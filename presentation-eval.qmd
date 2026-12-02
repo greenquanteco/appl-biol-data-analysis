@@ -1,6 +1,7 @@
 ---
 format:
   pdf:
+    latex-auto-install: false
     documentclass: article
     papersize: letter
     geometry:
@@ -58,6 +59,9 @@ Completes the presentation within the allotted time, leaving adequate time for q
 \end{tabular}
 
 \vspace{0.12in}
+
+{{< pagebreak >}}
+
 
 **Strengths and comments**
 
