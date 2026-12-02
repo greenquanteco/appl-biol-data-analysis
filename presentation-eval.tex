@@ -9,7 +9,7 @@
   letterpaper,
 ]{article}
 \usepackage{xcolor}
-\usepackage[margin=1in,margin=0.65in]{geometry}
+\usepackage[margin=1in,top=0.5in,bottom=0.5in,left=0.75in,right=0.75in]{geometry}
 \usepackage{amsmath,amssymb}
 \setcounter{secnumdepth}{5}
 \usepackage{iftex}
@@ -114,6 +114,9 @@
 \usepackage{setspace}
 \usepackage{microtype}
 \emergencystretch=3em
+\usepackage{array}
+\usepackage{pgffor}
+\pagestyle{empty}
 \makeatletter
 \@ifpackageloaded{caption}{}{\usepackage{caption}}
 \AtBeginDocument{%
@@ -211,10 +214,10 @@ demonstrated at all.
 \vspace{0.05in}
 
 \renewcommand{\arraystretch}{1.2}
-\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}X c c c@{}}
-\toprule
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{4.35in} c c c@{}}
+\hline
 \textbf{Criterion} & \textbf{Rating} & \textbf{Max.} & \textbf{Earned} \\
-\midrule
+\hline
 \textbf{Research question and hypotheses} & & & \\
 Provides sufficient biological context; clearly states the research question, hypotheses and testable predictions, as applicable. & 1\quad 2\quad 3\quad 4 & 12 & \rule{0.45in}{0.4pt} \\[5pt]
 \textbf{Data and statistical methods} & & & \\
@@ -227,10 +230,10 @@ Connects results to the research question and predictions; draws biologically me
 Demonstrates understanding of the data, analytical choices, statistical results and limitations; responds accurately and thoughtfully to questions. & 1\quad 2\quad 3\quad 4 & 12 & \rule{0.45in}{0.4pt} \\[5pt]
 \textbf{Adherence to time limit} & & & \\
 Completes the presentation within the allotted time, leaving adequate time for questions and transition. & 1\quad 2\quad 3\quad 4 & 6 & \rule{0.45in}{0.4pt} \\
-\midrule
+\hline
 \textbf{Total} & & \textbf{60} & \rule{0.45in}{0.4pt} \\
-\bottomrule
-\end{tabularx}
+\hline
+\end{tabular}
 
 \vspace{0.12in}
 
