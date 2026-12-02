@@ -1,0 +1,77 @@
+---
+format:
+  pdf:
+    documentclass: article
+    papersize: letter
+    geometry: margin=0.65in
+    fontsize: 10pt
+    include-in-heaader:
+      text: |
+        \usepackage{array}
+        \usepackage{tabularx}
+        \usepackage{booktabs}
+        \pagestyle{empty}
+---
+
+\begin{center}
+{\Large\bfseries Course Project Presentation Evaluation}\\[3pt]
+{\normalsize BIOL 7410 -- Applied Biological Data Analysis -- Fall 2026}
+\end{center}
+
+\vspace{0.12in}
+
+**Student:** \hrulefill \hspace{0.2in} **Date:** \rule{1.15in}{0.4pt}
+
+**Project:** \hrulefill
+
+**Presentation duration:** \rule{0.65in}{0.4pt} min \hfill Target: 8--10 min; total slot: 12 min
+
+\vspace{0.08in}
+
+**Scoring:** Circle one rating per criterion. 1 = Unsatisfactory; 2 = Developing; 3 = Meets expectations; 4 = Exceeds expectations. Points earned = maximum points $\times$ rating / 4. Use 0 for a criterion not demonstrated at all.
+
+\vspace{0.05in}
+
+\renewcommand{\arraystretch}{1.2}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}X c c c@{}}
+\toprule
+\textbf{Criterion} & \textbf{Rating} & \textbf{Max.} & \textbf{Earned} \\
+\midrule
+\textbf{Research question and hypotheses} & & & \\
+Provides sufficient biological context; clearly states the research question, hypotheses and testable predictions, as applicable. & 1\quad 2\quad 3\quad 4 & 12 & \rule{0.45in}{0.4pt} \\[5pt]
+\textbf{Data and statistical methods} & & & \\
+Explains variables, sampling or experimental design and data structure; selects and justifies appropriate analyses; addresses relevant assumptions and model adequacy. & 1\quad 2\quad 3\quad 4 & 12 & \rule{0.45in}{0.4pt} \\[5pt]
+\textbf{Presentation of findings} & & & \\
+Communicates key statistical results accurately using appropriate figures, tables and numerical summaries; conveys effect sizes and uncertainty where relevant. & 1\quad 2\quad 3\quad 4 & 12 & \rule{0.45in}{0.4pt} \\[5pt]
+\textbf{Interpretation and conclusions} & & & \\
+Connects results to the research question and predictions; draws biologically meaningful conclusions supported by the analysis; recognizes limitations. & 1\quad 2\quad 3\quad 4 & 6 & \rule{0.45in}{0.4pt} \\[5pt]
+\textbf{Questions and answers} & & & \\
+Demonstrates understanding of the data, analytical choices, statistical results and limitations; responds accurately and thoughtfully to questions. & 1\quad 2\quad 3\quad 4 & 12 & \rule{0.45in}{0.4pt} \\[5pt]
+\textbf{Adherence to time limit} & & & \\
+Completes the presentation within the allotted time, leaving adequate time for questions and transition. & 1\quad 2\quad 3\quad 4 & 6 & \rule{0.45in}{0.4pt} \\
+\midrule
+\textbf{Total} & & \textbf{60} & \rule{0.45in}{0.4pt} \\
+\bottomrule
+\end{tabularx}
+
+\vspace{0.12in}
+
+**Strengths and comments**
+
+\vspace{0.25in}
+\hrule
+\vspace{0.28in}
+\hrule
+
+\vspace{0.12in}
+
+**Areas for improvement / analytical issues to address**
+
+\vspace{0.25in}
+\hrule
+\vspace{0.28in}
+\hrule
+
+\vfill
+
+\noindent\textbf{Presentation grade:} \rule{0.6in}{0.4pt} / 60 \hfill \textbf{Percentage:} \rule{0.6in}{0.4pt}\%
